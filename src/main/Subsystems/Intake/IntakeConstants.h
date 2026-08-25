@@ -18,7 +18,7 @@ struct IntakeConstants {
 	constexpr static const units::volt_t RollersActive = 10.0_V;
 	constexpr static const units::volt_t RollersActiveAuto = 10.0_V;
 	constexpr static const units::volt_t RollersStop = 0_V;
-	constexpr static const units::meter_t SliderOpen = 0.298_m;
+	constexpr static const units::meter_t SliderOpen = 0.280_m;
 	constexpr static const units::meter_t SliderClose = 0.10_m;
 	constexpr static const units::meter_t RollersShouldNotBeMoving = 0.20_m;
 
@@ -34,7 +34,7 @@ struct IntakeConstants {
 
 	constexpr static const units::meter_t PinionDiameter = 0.0254_m;
 	constexpr static const double SensorToMechanism = 0.166666;
-	constexpr static const double RotorToSensor = 38.4; //Dicen que es el doble. Antes 22.5 
+	constexpr static const double RotorToSensor = 22.5; //Dicen que es el doble. Antes 22.5 
 	constexpr static const units::current::ampere_t CurrentLimimtStuckFuels = 40_A;
 
 
@@ -110,7 +110,7 @@ struct IntakeConstants {
 
 		CanCoderConfig SliderCanCoderConfig;
 		SliderCanCoderConfig.CanCoderId = SliderCanCoderID;
-		SliderCanCoderConfig.Offset = 0.06787109375_tr;
+		SliderCanCoderConfig.Offset = 0.062744140625_tr;
 		SliderCanCoderConfig.SensorDirection = ctre::phoenix6::signals::SensorDirectionValue::CounterClockwise_Positive;
 		SliderCanCoderConfig.absoluteDiscontinuityPoint = 0.75_tr;
 
